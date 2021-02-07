@@ -5,6 +5,7 @@ Admins can disable the plugin using '/livecheckconfig ENABLED <true|false>'
 
 As of release 1.0, the plugin supports the following config fields
 
+# Preferences
 >## PREFS_API_URL (string) [preferences.api_url]
 > URL to send requests to
 >
@@ -27,3 +28,13 @@ As of release 1.0, the plugin supports the following config fields
 > The minimum number of viewers a streamer must have
 >
 > See PREFS_MIN_VIEWERS_ENABLED
+
+
+***
+
+# Messages
+>## MESSAGES_NO_TWITCH (string) [message.no_twitch]
+> Message to send users when they have no linked twitch
+
+>## MESSAGES_OFFLINE (string) [messages.offline]
+> Shown to users when they are kicked for not streaming
