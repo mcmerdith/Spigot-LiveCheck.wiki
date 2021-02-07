@@ -1,6 +1,10 @@
 # API Documentation
 
-The plugin references a URL defined in the config by PREFS_API_URL (preferences.api_url) 
+The plugin references a URL defined in the config by PREFS_API_URL (preferences.api_url)
+
+If the URL is invalid, the API server encounters an error, or the API server is down, the plugin will timeout the request
+
+If a timeout occurs, the plugin will halt execution for 60 seconds (1200 ticks) and the event will be logged to the console
 
 >## Making an API call
 >
@@ -17,3 +21,5 @@ The plugin references a URL defined in the config by PREFS_API_URL (preferences.
 > The plugin expects a result formatted as a JSON object with 2 fields: online (boolean) and viewers (integer)
 >
 > Example: `{"online":true,"viewers":10}`
+>
+> If the API Response is invalid, the user will be ignored for that cycle
