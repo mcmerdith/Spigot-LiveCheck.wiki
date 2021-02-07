@@ -2,7 +2,7 @@
 
 When the server starts (or reloads) the plugin will initialize by default
 
-Admins can disable the plugin using '/livecheckconfig ENABLED <true|false>'
+Admins can disable the plugin using `/livecheckconfig ENABLED <true|false>`
 
 [Configuration](configuration)
 
