@@ -8,4 +8,6 @@
 >## /livechecklink twitch_name mc_username
 > Link a player to a Twitch account
 >
-> By default, MC username is ignored
+> By default, MC username is ignored unless a user is an administrator
+>
+> See [PREFS_NON_OP_LINK_OTHER_PLAYERS](home#PREFS_NON_OP_LINK_OTHER_PLAYERS)
