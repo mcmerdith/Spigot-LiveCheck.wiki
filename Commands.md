@@ -10,4 +10,4 @@
 >
 > By default, MC username is ignored unless a user is an administrator
 >
-> See [PREFS_NON_OP_LINK_OTHER_PLAYERS](home#PREFS_NON_OP_LINK_OTHER_PLAYERS)
+> See [PREFS_NON_OP_LINK_OTHER_PLAYERS](configuration#prefs_non_op_link_other_players-boolean-preferencesnon_op_link_other_players)
